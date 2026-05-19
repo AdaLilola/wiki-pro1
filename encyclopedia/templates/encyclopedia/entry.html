@@ -1,0 +1,24 @@
+{% extends "encyclopedia/layout.html" %}
+
+{% block title %}
+    {{ title }}
+{% endblock %}
+
+{% block body %}
+
+    {{ content|safe }}
+
+    <br><br>
+
+    <a href="{% url 'editp' title %}">Edit page</a>
+
+    <hr>
+
+    <!-- <form action="{% url 'delete' title %}" method="post">
+        {% csrf_token %}
+        <button type="submit" style="color:rgb(228, 224, 224);">
+            Delete Page
+        </button>
+    </form> -->
+
+{% endblock %}
