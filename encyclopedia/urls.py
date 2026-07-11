@@ -9,7 +9,6 @@ urlpatterns = [
     path("createp", views.create, name="createp"),
     path("editp/<str:title>", views.edit, name="editp"),
     path("randomp",views.random_page, name="randomp"),
-    path("delete/<str:title>", views.delete_entry, name="delete")
 ]
 
 

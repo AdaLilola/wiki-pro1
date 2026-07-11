@@ -1,1 +1,0 @@
-A wiki is a collaborative website that allows users to create, edit, and link pages together.>>

@@ -6,19 +6,18 @@ Create New Page
 
 {% block body %}
 
-<h1>Create New Page</h1>
-
 {% if error %}
-    <p style="color:red">{{ error }}</p>
+<p style="color:red;">{{ error }}</p>
 {% endif %}
 
-<form action="{% url 'createp' %}" method="post">
+<form method="POST">
     {% csrf_token %}
 
     <input type="text" name="title" placeholder="Page name">
     <br><br>
 
     <textarea name="content" placeholder="Markdown content"></textarea>
+
     <br><br>
 
     <button type="submit">Save</button>

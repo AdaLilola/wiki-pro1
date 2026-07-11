@@ -59,5 +59,23 @@
 </body>
 </html> -->
 
-<h1>Error</h1>
-<p>{{ message }}</p> 
+
+{% extends "encyclopedia/layout.html" %}
+
+{% block title %}
+    Encyclopedia
+{% endblock %}
+
+{% block body %}
+    <h1>Error</h1>
+    <h2>Entry not found. Check spelling or create new entry.</h2>
+
+    <ul>
+        {% for entry in entries %}
+        <li>
+            <a href="{% url 'entry' entry %}">{{entry}}</a>
+        </li>
+        {% endfor %}
+    </ul>
+
+{% endblock %}
